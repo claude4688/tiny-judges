@@ -1,7 +1,7 @@
 """Big model designs the schema, small model labels everything, big model takes the unsure ones.
 
 1. qwen3.6 reads the data (up to DESIGN_SAMPLE lines) and writes a schema with choice descriptions.
-2. nimble scores every line -> calibrated probabilities (official prompt + logprobs).
+2. nimble scores every line -> calibrated probabilities (Ollama decision API).
 3. Lines where nimble's top choice has p < THRESHOLD go to qwen3.6.
 
 Measured on gold.json (see eval.py): nimble alone 39/40, p>=0.9 was 37/37 correct,

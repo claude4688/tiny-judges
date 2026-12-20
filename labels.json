@@ -1,273 +1,277 @@
 {
  "schema": {
   "field": "feedback_category",
-  "description": "Categorizes user feedback into distinct types such as bugs, feature requests, pricing issues, or general sentiment to enable small model classification.",
+  "description": "Categorizes user feedback into distinct functional or experiential themes to enable accurate classification by a small model.",
   "choices": [
    {
-    "label": "bug_or_crash",
-    "desc": "Reports technical failures, crashes, login errors, or broken functionality."
+    "label": "bug_crash",
+    "desc": "Reports technical failures, crashes, login errors, or broken features like notifications and sync."
+   },
+   {
+    "label": "ui_usability",
+    "desc": "Comments on visual design, readability, interface layout, font size, or ease of use."
    },
    {
     "label": "feature_request",
-    "desc": "Suggests new features, integrations, UI changes, or improvements to existing tools."
+    "desc": "Suggests new capabilities, integrations, export options, or platform support not currently available."
    },
    {
-    "label": "pricing_or_billing",
-    "desc": "Complains about costs, subscription fees, unexpected charges, refunds, or payment issues."
+    "label": "pricing_billing",
+    "desc": "Discusses subscription costs, price changes, billing errors, refunds, or tier limitations."
    },
    {
-    "label": "support_experience",
-    "desc": "Comments on the quality, speed, or attitude of customer service interactions."
+    "label": "performance",
+    "desc": "Addresses speed issues, battery drain, loading times, or resource consumption on devices."
    },
    {
-    "label": "positive_sentiment",
-    "desc": "Expresses general satisfaction, praise for specific features, or overall app enjoyment."
+    "label": "support_service",
+    "desc": "Evaluates the responsiveness, attitude, or effectiveness of customer support interactions."
    },
    {
-    "label": "negative_sentiment",
-    "desc": "Expresses dissatisfaction, frustration, or criticism without specifying a technical bug or billing issue."
+    "label": "general_sentiment",
+    "desc": "Expresses overall satisfaction, praise, criticism, or neutral opinions without specific technical details."
    }
   ]
  },
  "rows": [
   {
    "text": "更新之後每次開啟都閃退，根本沒辦法用",
-   "label": "bug_or_crash",
-   "p": 0.991,
+   "label": "bug_crash",
+   "p": 0.998,
    "by": "nimble"
   },
   {
    "text": "登入一直跳驗證碼錯誤，明明輸入正確",
-   "label": "bug_or_crash",
-   "p": 0.978,
+   "label": "bug_crash",
+   "p": 0.991,
    "by": "nimble"
   },
   {
    "text": "希望可以加入深色模式，晚上看很刺眼",
    "label": "feature_request",
-   "p": 0.991,
-   "by": "nimble"
+   "p": 0.51,
+   "by": "qwen3.6:35b-mlx"
   },
   {
    "text": "介面很乾淨，操作直覺，推推",
-   "label": "positive_sentiment",
-   "p": 0.996,
-   "by": "nimble"
+   "label": "ui_usability",
+   "p": 0.831,
+   "by": "qwen3.6:35b-mlx"
   },
   {
    "text": "訂閱費用從 90 漲到 150，太貴了",
-   "label": "pricing_or_billing",
-   "p": 0.994,
+   "label": "pricing_billing",
+   "p": 0.999,
    "by": "nimble"
   },
   {
    "text": "客服三天都沒回信，到底有沒有人在處理",
-   "label": "support_experience",
-   "p": 0.89,
-   "by": "qwen3.6:35b-mlx"
+   "label": "support_service",
+   "p": 0.999,
+   "by": "nimble"
   },
   {
    "text": "能不能支援 Apple Watch？",
    "label": "feature_request",
-   "p": 0.992,
+   "p": 0.998,
    "by": "nimble"
   },
   {
    "text": "同步功能很好用，手機跟電腦資料都一致",
-   "label": "positive_sentiment",
-   "p": 0.998,
+   "label": "general_sentiment",
+   "p": 0.983,
    "by": "nimble"
   },
   {
    "text": "上傳照片到一半就卡住，重試也一樣",
-   "label": "bug_or_crash",
-   "p": 0.986,
+   "label": "bug_crash",
+   "p": 0.95,
    "by": "nimble"
   },
   {
    "text": "廣告太多了，每點一下就跳一個",
-   "label": "negative_sentiment",
-   "p": 0.943,
-   "by": "nimble"
+   "label": "ui_usability",
+   "p": 0.791,
+   "by": "qwen3.6:35b-mlx"
   },
   {
    "text": "請問要怎麼把資料匯出成 Excel？",
    "label": "feature_request",
-   "p": 0.914,
+   "p": 0.994,
    "by": "nimble"
   },
   {
    "text": "付款後沒有解鎖進階功能，錢被扣了",
-   "label": "pricing_or_billing",
-   "p": 0.905,
+   "label": "pricing_billing",
+   "p": 0.995,
    "by": "nimble"
   },
   {
    "text": "App crashes when I rotate the screen",
-   "label": "bug_or_crash",
-   "p": 0.998,
+   "label": "bug_crash",
+   "p": 0.996,
    "by": "nimble"
   },
   {
    "text": "Love the new widget, super handy",
-   "label": "positive_sentiment",
-   "p": 0.999,
+   "label": "general_sentiment",
+   "p": 0.974,
    "by": "nimble"
   },
   {
    "text": "Please add an option to export as PDF",
    "label": "feature_request",
-   "p": 0.999,
+   "p": 1.0,
    "by": "nimble"
   },
   {
    "text": "Why was I charged twice this month?",
-   "label": "pricing_or_billing",
-   "p": 0.998,
+   "label": "pricing_billing",
+   "p": 1.0,
    "by": "nimble"
   },
   {
    "text": "Notifications stopped working after the last update",
-   "label": "bug_or_crash",
-   "p": 0.993,
+   "label": "bug_crash",
+   "p": 0.999,
    "by": "nimble"
   },
   {
    "text": "Is there a way to share a list with my family?",
    "label": "feature_request",
-   "p": 0.962,
+   "p": 0.951,
    "by": "nimble"
   },
   {
    "text": "The free tier is too limited, 3 items is nothing",
-   "label": "negative_sentiment",
-   "p": 0.938,
+   "label": "pricing_billing",
+   "p": 0.994,
    "by": "nimble"
   },
   {
    "text": "Support replied within an hour and fixed my issue, thanks!",
-   "label": "support_experience",
-   "p": 0.982,
+   "label": "support_service",
+   "p": 0.995,
    "by": "nimble"
   },
   {
    "text": "字體太小，長輩看不清楚，希望能調整大小",
-   "label": "feature_request",
-   "p": 0.94,
+   "label": "ui_usability",
+   "p": 0.999,
    "by": "nimble"
   },
   {
    "text": "搜尋功能找不到我剛建立的項目",
-   "label": "bug_or_crash",
-   "p": 0.874,
+   "label": "bug_crash",
+   "p": 0.88,
    "by": "qwen3.6:35b-mlx"
   },
   {
    "text": "退款申請送出兩週了還沒處理",
-   "label": "pricing_or_billing",
-   "p": 0.886,
+   "label": "pricing_billing",
+   "p": 0.897,
    "by": "qwen3.6:35b-mlx"
   },
   {
    "text": "這是我用過最好的記帳 App",
-   "label": "positive_sentiment",
-   "p": 0.999,
+   "label": "general_sentiment",
+   "p": 0.996,
    "by": "nimble"
   },
   {
    "text": "可以增加多語言嗎？日文介面",
    "label": "feature_request",
-   "p": 0.997,
+   "p": 0.982,
    "by": "nimble"
   },
   {
    "text": "電池消耗很快，背景一直在跑",
-   "label": "bug_or_crash",
-   "p": 0.734,
-   "by": "qwen3.6:35b-mlx"
+   "label": "performance",
+   "p": 0.999,
+   "by": "nimble"
   },
   {
    "text": "Dark mode text is unreadable, grey on black",
-   "label": "bug_or_crash",
-   "p": 0.701,
-   "by": "qwen3.6:35b-mlx"
+   "label": "ui_usability",
+   "p": 0.998,
+   "by": "nimble"
   },
   {
    "text": "Can't log in with Google anymore",
-   "label": "bug_or_crash",
-   "p": 0.99,
+   "label": "bug_crash",
+   "p": 0.995,
    "by": "nimble"
   },
   {
    "text": "Would pay more if you added calendar sync",
    "label": "feature_request",
-   "p": 0.986,
+   "p": 0.982,
    "by": "nimble"
   },
   {
    "text": "How do I delete my account?",
-   "label": "support_experience",
-   "p": 0.572,
+   "label": "feature_request",
+   "p": 0.5,
    "by": "qwen3.6:35b-mlx"
   },
   {
    "text": "資料莫名其妙消失了，好幾個月的紀錄都不見",
-   "label": "bug_or_crash",
-   "p": 0.93,
+   "label": "bug_crash",
+   "p": 0.975,
    "by": "nimble"
   },
   {
    "text": "新版 UI 改得很難用，找不到設定在哪",
-   "label": "negative_sentiment",
-   "p": 0.976,
+   "label": "ui_usability",
+   "p": 0.996,
    "by": "nimble"
   },
   {
    "text": "希望能有家庭共享方案",
    "label": "feature_request",
-   "p": 0.995,
+   "p": 0.993,
    "by": "nimble"
   },
   {
    "text": "The app is fine I guess",
-   "label": "positive_sentiment",
-   "p": 0.93,
+   "label": "general_sentiment",
+   "p": 0.992,
    "by": "nimble"
   },
   {
    "text": "客服態度很好，很有耐心",
-   "label": "support_experience",
-   "p": 0.998,
-   "by": "nimble"
-  },
-  {
-   "text": "App is slow to load on older Android phones",
-   "label": "bug_or_crash",
-   "p": 0.573,
-   "by": "qwen3.6:35b-mlx"
-  },
-  {
-   "text": "有沒有教學影片？第一次用不太會",
-   "label": "feature_request",
-   "p": 0.841,
-   "by": "qwen3.6:35b-mlx"
-  },
-  {
-   "text": "Cancelled my subscription but still got billed",
-   "label": "pricing_or_billing",
+   "label": "support_service",
    "p": 0.997,
    "by": "nimble"
   },
   {
+   "text": "App is slow to load on older Android phones",
+   "label": "performance",
+   "p": 1.0,
+   "by": "nimble"
+  },
+  {
+   "text": "有沒有教學影片？第一次用不太會",
+   "label": "feature_request",
+   "p": 0.726,
+   "by": "qwen3.6:35b-mlx"
+  },
+  {
+   "text": "Cancelled my subscription but still got billed",
+   "label": "pricing_billing",
+   "p": 1.0,
+   "by": "nimble"
+  },
+  {
    "text": "離線模式很實用，搭飛機也能用",
-   "label": "positive_sentiment",
-   "p": 0.988,
+   "label": "general_sentiment",
+   "p": 0.919,
    "by": "nimble"
   },
   {
    "text": "I wish there was a desktop version",
    "label": "feature_request",
-   "p": 0.972,
+   "p": 0.997,
    "by": "nimble"
   }
  ]
